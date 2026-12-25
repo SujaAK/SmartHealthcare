@@ -21,7 +21,7 @@ app.use("/api/profile", require("./routes/profile"));
 app.use("/api/doctors", require("./routes/doctorRoutes"));
 app.use("/api/appointments", require("./routes/appointmentRoutes"));
 app.use("/api/appointments", require("./routes/manageAppointment"));
-app.use("/api/feedback", require("./routes/FeedbackRoutes"));
+app.use("/api/feedback", require("./routes/FeedBackRoutes"));
 app.use("/api/blood", require("./routes/BloodRoutes"));
 app.use("/api/admin", require("./routes/adminRoutes"));
  
